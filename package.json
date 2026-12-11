@@ -1,0 +1,22 @@
+{
+  "name": "newco-vendor-network",
+  "private": true,
+  "version": "0.1.0",
+  "description": "NewCo Vendor Network prototype: vendor intake -> AI draft -> staff review -> approval",
+  "workspaces": ["server", "web"],
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev -w server\" \"npm run dev -w web\"",
+    "seed": "npm run seed -w server",
+    "seed:demo": "npm run seed -w server -- --with-packets",
+    "test": "npm run test -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web",
+    "gate:check": "node scripts/hash-gate.mjs check",
+    "gate:sign": "node scripts/hash-gate.mjs sign",
+    "learning:demo": "npm run learning:demo -w server",
+    "build": "npm run build -w web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

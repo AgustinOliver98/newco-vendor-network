@@ -1,0 +1,12 @@
+{
+  "signedAt": "2026-12-11T00:57:25.829Z",
+  "reason": "Initial signature, added after the build: spec 001 and the existing test suite as reviewed on 2026-12-10",
+  "files": {
+    "server/test/access.test.ts": "ce35107d531988202e0ca116a4bfae855925d3c0fbfaeb2098f8cb0fc477a9a0",
+    "server/test/credentials.test.ts": "3ae863d0269c7d5a2a7151868c9ce5d0dbf0f561e0662c42f953d0aae40c76e0",
+    "server/test/helpers.ts": "5383d543fea2f58cd79bb3624008e6095dbbc00413cfbe27f0d8260dcc1de433",
+    "server/test/learning.test.ts": "f358da3615df8d7b7a02b28debc237b4f985f0d05fc3ed15bb8ceef5ab165ec1",
+    "server/test/pricing.test.ts": "034465db3d2706cf855fd599f10b5ccd18ba87e060c8e8d61f6c259bb296d08d",
+    "specs/001-vendor-intake-to-approval.md": "2d031c4af852f5a3b7e01fafc3b799a8cc619c4fece6185dad03b8a89d0afd18"
+  }
+}
